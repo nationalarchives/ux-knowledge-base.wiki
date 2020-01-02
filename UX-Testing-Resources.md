@@ -22,3 +22,7 @@
 
 **Remote testing tools**
 [Remote testing checklist and thinkaloud protocol](http://narnia-apps/objref.asp?id=A4278968)
+
+**Survey tools**
+[Login and settings] (http://narnia-apps/objref.asp?id=A5135795)
+[Smart Survey] (https://www.smartsurvey.co.uk/)
