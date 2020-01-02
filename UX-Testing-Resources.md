@@ -19,3 +19,6 @@
 
 **Observation tools**
 [Dos & Don'ts](http://narnia-apps/objref.asp?id=A4696817)
+
+**Remote testing tools**
+[Remote testing checklist and thinkaloud protocol](http://narnia-apps/objref.asp?id=A4278968)
